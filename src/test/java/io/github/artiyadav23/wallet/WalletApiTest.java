@@ -1,11 +1,11 @@
-package com.example.wallet;
+package io.github.artiyadav23.wallet;
 
 import java.util.List;
 import java.util.Map;
 import java.util.concurrent.CompletableFuture;
 import java.util.concurrent.TimeUnit;
 
-import com.example.wallet.model.Account;
+import io.github.artiyadav23.wallet.model.Account;
 import com.fasterxml.jackson.databind.JsonNode;
 import org.junit.jupiter.api.BeforeEach;
 import org.junit.jupiter.api.Test;

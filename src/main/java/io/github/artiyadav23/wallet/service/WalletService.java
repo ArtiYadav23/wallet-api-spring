@@ -1,13 +1,13 @@
-package com.example.wallet.service;
+package io.github.artiyadav23.wallet.service;
 
 import java.util.HashMap;
 import java.util.Map;
 import java.util.UUID;
 
-import com.example.wallet.exception.WalletError;
-import com.example.wallet.exception.WalletException;
-import com.example.wallet.model.Account;
-import com.example.wallet.model.TransferResult;
+import io.github.artiyadav23.wallet.exception.WalletError;
+import io.github.artiyadav23.wallet.exception.WalletException;
+import io.github.artiyadav23.wallet.model.Account;
+import io.github.artiyadav23.wallet.model.TransferResult;
 import org.springframework.stereotype.Service;
 
 @Service

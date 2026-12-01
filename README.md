@@ -26,7 +26,7 @@ To build and run the executable JAR instead, run `mvn package` followed by `java
 ```text
 src/
   main/
-    java/com/example/wallet/
+    java/io/github/artiyadav23/wallet/
       WalletApplication.java
       api/
         WalletController.java       HTTP endpoints
@@ -36,7 +36,7 @@ src/
       service/WalletService.java    Balance rules and synchronized in-memory storage
     resources/application.properties
   test/
-    java/com/example/wallet/WalletApiTest.java
+    java/io/github/artiyadav23/wallet/WalletApiTest.java
 pom.xml                             Maven build and dependencies
 ```
 

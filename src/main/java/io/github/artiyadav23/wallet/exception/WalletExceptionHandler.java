@@ -1,6 +1,6 @@
-package com.example.wallet.exception;
+package io.github.artiyadav23.wallet.exception;
 
-import com.example.wallet.api.WalletController;
+import io.github.artiyadav23.wallet.api.WalletController;
 import org.springframework.http.HttpStatus;
 import org.springframework.http.ResponseEntity;
 import org.springframework.http.converter.HttpMessageNotReadableException;

@@ -1,3 +1,3 @@
-package com.example.wallet.model;
+package io.github.artiyadav23.wallet.model;
 
 public record Account(String id, long balancePaise) {}

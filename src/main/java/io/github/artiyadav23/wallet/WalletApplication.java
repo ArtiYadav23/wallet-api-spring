@@ -1,4 +1,4 @@
-package com.example.wallet;
+package io.github.artiyadav23.wallet;
 
 import org.springframework.boot.SpringApplication;
 import org.springframework.boot.autoconfigure.SpringBootApplication;

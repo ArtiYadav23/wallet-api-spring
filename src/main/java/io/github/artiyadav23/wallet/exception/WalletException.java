@@ -1,4 +1,4 @@
-package com.example.wallet.exception;
+package io.github.artiyadav23.wallet.exception;
 
 public final class WalletException extends RuntimeException {
     private final WalletError error;

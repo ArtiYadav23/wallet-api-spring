@@ -1,4 +1,4 @@
-package com.example.wallet.api.request;
+package io.github.artiyadav23.wallet.api.request;
 
 import com.fasterxml.jackson.databind.JsonNode;
 
