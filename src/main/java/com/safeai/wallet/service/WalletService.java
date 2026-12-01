@@ -1,13 +1,13 @@
-package io.github.artiyadav23.wallet.service;
+package com.safeai.wallet.service;
 
 import java.util.HashMap;
 import java.util.Map;
 import java.util.UUID;
 
-import io.github.artiyadav23.wallet.exception.WalletError;
-import io.github.artiyadav23.wallet.exception.WalletException;
-import io.github.artiyadav23.wallet.model.Account;
-import io.github.artiyadav23.wallet.model.TransferResult;
+import com.safeai.wallet.exception.WalletError;
+import com.safeai.wallet.exception.WalletException;
+import com.safeai.wallet.model.Account;
+import com.safeai.wallet.model.TransferResult;
 import org.springframework.stereotype.Service;
 
 @Service

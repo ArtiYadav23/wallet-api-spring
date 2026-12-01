@@ -1,4 +1,4 @@
-package io.github.artiyadav23.wallet;
+package com.safeai.wallet;
 
 import org.springframework.boot.SpringApplication;
 import org.springframework.boot.autoconfigure.SpringBootApplication;

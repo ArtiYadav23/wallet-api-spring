@@ -1,7 +1,7 @@
-package io.github.artiyadav23.wallet.api.request;
+package com.safeai.wallet.api.request;
 
-import io.github.artiyadav23.wallet.exception.WalletError;
-import io.github.artiyadav23.wallet.exception.WalletException;
+import com.safeai.wallet.exception.WalletError;
+import com.safeai.wallet.exception.WalletException;
 import com.fasterxml.jackson.databind.JsonNode;
 
 final class WalletRequestBody {

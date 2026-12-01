@@ -1,4 +1,4 @@
-package io.github.artiyadav23.wallet.exception;
+package com.safeai.wallet.exception;
 
 public enum WalletError {
     ACCOUNT_NOT_FOUND("account_not_found"),

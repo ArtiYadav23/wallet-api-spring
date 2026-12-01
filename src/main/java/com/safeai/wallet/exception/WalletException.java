@@ -1,4 +1,4 @@
-package io.github.artiyadav23.wallet.exception;
+package com.safeai.wallet.exception;
 
 public final class WalletException extends RuntimeException {
     private final WalletError error;

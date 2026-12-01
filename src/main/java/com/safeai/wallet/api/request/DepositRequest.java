@@ -1,4 +1,4 @@
-package io.github.artiyadav23.wallet.api.request;
+package com.safeai.wallet.api.request;
 
 import com.fasterxml.jackson.databind.JsonNode;
 

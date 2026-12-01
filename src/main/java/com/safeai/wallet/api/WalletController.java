@@ -1,12 +1,12 @@
-package io.github.artiyadav23.wallet.api;
+package com.safeai.wallet.api;
 
 import java.net.URI;
 
-import io.github.artiyadav23.wallet.api.request.DepositRequest;
-import io.github.artiyadav23.wallet.api.request.TransferRequest;
-import io.github.artiyadav23.wallet.model.Account;
-import io.github.artiyadav23.wallet.model.TransferResult;
-import io.github.artiyadav23.wallet.service.WalletService;
+import com.safeai.wallet.api.request.DepositRequest;
+import com.safeai.wallet.api.request.TransferRequest;
+import com.safeai.wallet.model.Account;
+import com.safeai.wallet.model.TransferResult;
+import com.safeai.wallet.service.WalletService;
 import com.fasterxml.jackson.databind.JsonNode;
 import org.springframework.http.ResponseEntity;
 import org.springframework.web.bind.annotation.GetMapping;
